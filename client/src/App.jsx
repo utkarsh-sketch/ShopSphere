@@ -49,7 +49,7 @@ function App() {
 
       <main className="container">
         <section className="hero">
-          <h1>Welcome to ShopSphere change 1 is made</h1>
+          <h1>Welcome to ShopSphere - Explore Our Products</h1>
           <p>Discover amazing products at ShopSphere. Now Live!</p>
         </section>
 
